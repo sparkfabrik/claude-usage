@@ -9,7 +9,7 @@ INSTALL_DIR   := $(HOME)/.local/bin
 
 # Tool versions (pinned for reproducibility)
 # https://github.com/golangci/golangci-lint/releases
-GOLANGCI_LINT_VERSION := 2.14.0
+GOLANGCI_LINT_VERSION := 2.15.0
 
 # Local tool binaries
 BIN_DIR       := $(CURDIR)/.bin
